@@ -119,8 +119,7 @@ console.log(sum);  // Output: 10
 ```
 
 ---
-
-# ### To install React in a Vite project, follow these steps:
+To install React in a Vite project, follow these steps:
 
 ### **1. Install Node.js (if not installed)**
 Make sure you have Node.js installed. You can check your version by running:
@@ -139,7 +138,10 @@ Run the following command to set up a Vite project with React:
 ```sh
 npm create vite@latest my-react-app -- --template react
 ```
-
+or, if using **yarn**:
+```sh
+yarn create vite@latest my-react-app --template react
+```
 
 > Replace `my-react-app` with your project name.
 
@@ -155,18 +157,26 @@ cd my-react-app
 ### **4. Install Dependencies**
 Run the following command to install the required dependencies:
 
+```sh
 npm install
 ```
-
+or, if using **yarn**:
+```sh
+yarn
+```
 
 ---
 
 ### **5. Start the Development Server**
 Run the following command to start the development server:
 
+```sh
 npm run dev
 ```
-
+or, if using **yarn**:
+```sh
+yarn dev
+```
 
 This will start the server and provide a local URL (usually `http://localhost:5173/`) to view your React app.
 
@@ -178,6 +188,10 @@ Open the project in **VS Code** or any code editor of your choice:
 ```sh
 code .
 ```
+
+---
+
+
 
 ---
 
@@ -284,11 +298,3 @@ const FetchData = () => {
 ```
 
 ---
-
-## 🎯 **Next Steps**
-1. **Practice**: Try writing small projects using these concepts.
-2. **Build a To-Do App**: Use `useState`, `map`, `filter` to manage tasks.
-3. **Fetch API Data**: Use `useEffect` to fetch and display data.
-4. **Explore Advanced React**: Learn Context API, Redux, and Routing.
-
-Would you like me to help with a specific React project or more in-depth explanations on any topic? 😊
