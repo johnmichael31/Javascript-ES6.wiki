@@ -155,7 +155,6 @@ cd my-react-app
 ### **4. Install Dependencies**
 Run the following command to install the required dependencies:
 
-```sh
 npm install
 ```
 
@@ -165,10 +164,9 @@ npm install
 ### **5. Start the Development Server**
 Run the following command to start the development server:
 
-```sh
 npm run dev
 ```
-```
+
 
 This will start the server and provide a local URL (usually `http://localhost:5173/`) to view your React app.
 
@@ -179,11 +177,6 @@ Open the project in **VS Code** or any code editor of your choice:
 
 ```sh
 code .
-```
-
----
-
-
 ```
 
 ---
