@@ -121,180 +121,84 @@ console.log(sum);  // Output: 10
 ---
 To install React in a Vite project, follow these steps:
 
-### **1. Install Node.js (if not installed)**
-Make sure you have Node.js installed. You can check your version by running:
+Here is a step-by-step procedure to install React using Vite:  
 
+---
+
+### **Step 1: Install Node.js**  
+Before installing Vite, ensure you have Node.js installed on your system.  
+
+#### **Check if Node.js is installed**  
+Open your terminal and run:  
 ```sh
 node -v
 ```
-
-If you don't have it, download and install it from [[nodejs.org](https://nodejs.org/)](https://nodejs.org/).
-
----
-
-### **2. Create a New Vite + React Project**
-Run the following command to set up a Vite project with React:
-
-```sh
-npm create vite@latest my-react-app -- --template react
-```
-or, if using **yarn**:
-```sh
-yarn create vite@latest my-react-app --template react
-```
-
-> Replace `my-react-app` with your project name.
+If Node.js is installed, you will see the version number. If not, download and install it from [[Node.js official website](https://nodejs.org/)](https://nodejs.org/).
 
 ---
 
-### **3. Navigate to the Project Folder**
+### **Step 2: Create a React Project with Vite**  
+
+1. Open a terminal and navigate to the folder where you want to create your React project.  
+   ```sh
+   cd path/to/your/directory
+   ```
+   
+2. Run the following command to create a new React project using Vite:  
+   ```sh
+   npm create vite@latest my-react-app
+   ```
+   - Replace `my-react-app` with your preferred project name.  
+   - If prompted, confirm the installation by pressing `y`.  
+
+3. Vite will ask you to select a framework. Choose `React` by using the arrow keys and pressing `Enter`.  
+
+4. Next, select a variant:  
+   - Choose `JavaScript` (if you want plain JS).  
+   - Choose `TypeScript` (if you want TypeScript support).  
+   Use arrow keys to navigate and press `Enter`.  
+
+---
+
+### **Step 3: Navigate to the Project Folder**  
+After the project is created, move into the project directory:  
 ```sh
 cd my-react-app
 ```
 
 ---
 
-### **4. Install Dependencies**
-Run the following command to install the required dependencies:
-
+### **Step 4: Install Dependencies**  
+Run the following command to install the necessary dependencies:  
 ```sh
 npm install
 ```
-or, if using **yarn**:
-```sh
-yarn
-```
 
 ---
 
-### **5. Start the Development Server**
-Run the following command to start the development server:
-
+### **Step 5: Start the Development Server**  
+Run the command below to start the Vite development server:  
 ```sh
 npm run dev
 ```
-or, if using **yarn**:
-```sh
-yarn dev
+After running this command, Vite will provide a local development server URL, such as:  
 ```
-
-This will start the server and provide a local URL (usually `http://localhost:5173/`) to view your React app.
+Local: http://localhost:5173/
+```
+Open the link in your browser to view your React app.
 
 ---
 
-### **6. Open the Project in a Code Editor**
-Open the project in **VS Code** or any code editor of your choice:
-
+### **Step 6: Open the Project in a Code Editor**  
+If you are using VS Code, you can open the project by running:  
 ```sh
 code .
 ```
 
 ---
 
-
-
----
-
-Now your React app is ready with Vite! 🚀 Let me know if you need further help. 😊
-## **Topic 2: React Basics**
-
-### **1. JSX (JavaScript XML)**
-JSX lets you write HTML-like syntax inside JavaScript.
-
-🔹 Example:
-```jsx
-const element = <h1>Hello, World!</h1>;
-```
-
----
-
-### **2. Components**
-React applications are built with components, which are **reusable UI blocks**.
-
-🔹 **Functional Component Example**:
-```jsx
-const Welcome = () => {
-  return <h1>Welcome to React!</h1>;
-};
-```
-
----
-
-### **3. Props and State**
-- **Props**: Passed to a component as **read-only** data.
-- **State**: Internal, **mutable** data in a component.
-
-🔹 **Using Props**:
-```jsx
-const Greeting = (props) => {
-  return <h1>Hello, {props.name}!</h1>;
-};
-
-// Usage
-<Greeting name="Alice" />
-```
-
-🔹 **Using State (`useState`)**:
-```jsx
-import { useState } from "react";
-
-const Counter = () => {
-  const [count, setCount] = useState(0);
-
-  return (
-    <div>
-      <p>Count: {count}</p>
-      <button onClick={() => setCount(count + 1)}>Increment</button>
-    </div>
-  );
-};
-```
-
----
-
-### **4. Event Handling**
-React handles events like `onClick`, `onChange`.
-
-🔹 Example:
-```jsx
-const Button = () => {
-  const handleClick = () => alert("Button Clicked!");
-  
-  return <button onClick={handleClick}>Click Me</button>;
-};
-```
-
----
-
-### **5. React Hooks (`useState`, `useEffect`)**
-Hooks let you use state and lifecycle features in functional components.
-
-🔹 **`useState` Example** (for state management):
-```jsx
-import { useState } from "react";
-
-const Toggle = () => {
-  const [isOn, setIsOn] = useState(false);
-
-  return <button onClick={() => setIsOn(!isOn)}>{isOn ? "ON" : "OFF"}</button>;
-};
-```
-
-🔹 **`useEffect` Example** (for side effects like API calls):
-```jsx
-import { useState, useEffect } from "react";
-
-const FetchData = () => {
-  const [data, setData] = useState(null);
-
-  useEffect(() => {
-    fetch("https://jsonplaceholder.typicode.com/todos/1")
-      .then(response => response.json())
-      .then(json => setData(json));
-  }, []);
-
-  return <pre>{JSON.stringify(data, null, 2)}</pre>;
-};
-```
+### **Step 7: Modify the App**  
+- Open `src/App.jsx` (or `src/App.tsx` if you selected TypeScript).  
+- Modify the file to test if your changes appear on the browser.  
 
 ---
